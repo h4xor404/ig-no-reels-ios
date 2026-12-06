@@ -1,0 +1,32 @@
+/* ==========================================================================
+   IG No Reels — Attribute-scoped hiding rules
+   All rules are gated on html[data-ig-*="true"] so popup toggles apply live
+   without reloading the page.
+   ========================================================================== */
+
+/* 1. Hide Reels Tab */
+html[data-ig-hide-reels-tab="true"] nav a[href="/reels/"],
+html[data-ig-hide-reels-tab="true"] nav a[href="/reels"],
+html[data-ig-hide-reels-tab="true"] [role="navigation"] a[href="/reels/"],
+html[data-ig-hide-reels-tab="true"] [role="navigation"] a[href="/reels"],
+html[data-ig-hide-reels-tab="true"] [role="tablist"] a[href$="/reels/"],
+html[data-ig-hide-reels-tab="true"] [role="tablist"] a[href="/reels/"],
+html[data-ig-hide-reels-tab="true"] nav a[aria-label="Reels"],
+html[data-ig-hide-reels-tab="true"] [role="navigation"] a[aria-label="Reels"],
+html[data-ig-hide-reels-tab="true"] nav li:has(> a[href="/reels/"]),
+html[data-ig-hide-reels-tab="true"] [role="navigation"] li:has(> a[href="/reels/"]),
+html[data-ig-hide-reels-tab="true"] [data-ig-stripped="reels-tab"] {
+  display: none !important;
+}
+
+/* 2. Hide Suggested Reels in Feed (strictly excluded on DM/Stories contexts) */
+html[data-ig-hide-suggested-reels="true"]:not([data-ig-route="dm"]):not([data-ig-route="stories"]) article:not([role="dialog"] *):not([aria-label*="Story" i] *):not([aria-label*="Stories" i] *):not([aria-label*="Direct" i] *):not([aria-label*="Message" i] *):has(a[href*="/reel/"], a[href*="/reels/"]),
+html[data-ig-hide-suggested-reels="true"]:not([data-ig-route="dm"]):not([data-ig-route="stories"]) [data-ig-stripped="suggested-reel"] {
+  display: none !important;
+}
+
+/* 3. Hide "Open in App" Banners */
+html[data-ig-hide-open-in-app="true"] [data-ig-stripped="open-in-app"],
+html[data-ig-hide-open-in-app="true"] [role="banner"]:has(a[href^="instagram://"], a[href*="apps.apple.com"], a[href*="play.google.com"]) {
+  display: none !important;
+}

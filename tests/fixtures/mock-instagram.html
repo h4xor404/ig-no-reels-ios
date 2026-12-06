@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 0 0 64px;
+      background: #fff;
+      color: #111;
+    }
+    [role="banner"] {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      background: #fafafa;
+      border-bottom: 1px solid #dbdbdb;
+    }
+    section[aria-label="Stories"] {
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      border-bottom: 1px solid #efefef;
+    }
+    main {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    article {
+      border: 1px solid #dbdbdb;
+      border-radius: 8px;
+      padding: 14px;
+    }
+    nav[role="navigation"] {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      padding: 12px;
+      background: #fff;
+      border-top: 1px solid #dbdbdb;
+    }
+  </style>
+</head>
+<body>
+  <div role="banner" data-testid="open-in-app-banner">
+    <span>Instagram</span>
+    <a href="instagram://app">Open in App</a>
+  </div>
+
+  <section aria-label="Stories" data-testid="stories-tray">
+    <div data-testid="story-reel-card">
+      <a href="/reel/STORY123/">Friend shared a Reel</a>
+    </div>
+  </section>
+
+  <main>
+    <article data-testid="normal-post">
+      <a href="/p/PHOTO1/">Normal Photo Post</a>
+    </article>
+
+    <article data-testid="reel-feed-article">
+      <a href="/reel/FEED456/">Feed Reel Video</a>
+    </article>
+
+    <article data-testid="suggested-reels-article">
+      <h2>Suggested Reels</h2>
+      <a href="/reels/SUG789/">Suggested Clip</a>
+    </article>
+  </main>
+
+  <nav role="navigation" aria-label="Primary navigation">
+    <a href="/" aria-label="Home" data-testid="home-tab">Home</a>
+    <a href="/explore/" aria-label="Explore" data-testid="explore-tab">Explore</a>
+    <a href="/reels/" aria-label="Reels" data-testid="reels-tab">Reels</a>
+    <a href="/direct/inbox/" aria-label="Direct" data-testid="dm-tab">Direct</a>
+    <a href="/profile/" aria-label="Profile" data-testid="profile-tab">Profile</a>
+  </nav>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>IG No Reels</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="title-row">
+        <img src="icon-48.png" alt="" class="logo" width="24" height="24">
+        <h1>IG No Reels</h1>
+      </div>
+      <p class="subtitle">Control Reels &amp; distractions on Instagram</p>
+    </header>
+
+    <section class="settings-list" aria-label="Extension settings">
+      <label class="setting-item" for="hideReelsTab">
+        <span class="setting-text">
+          <span class="setting-title">Hide Reels Tab</span>
+          <span class="setting-desc">Remove the Reels tab from navigation</span>
+        </span>
+        <span class="toggle">
+          <input type="checkbox" role="switch" id="hideReelsTab" data-key="hideReelsTab" checked>
+          <span class="slider" aria-hidden="true"></span>
+        </span>
+      </label>
+
+      <label class="setting-item" for="blockReelsRoutes">
+        <span class="setting-text">
+          <span class="setting-title">Block /reels/ &amp; /reel/ Routes</span>
+          <span class="setting-desc">Redirect away from direct Reels URLs</span>
+        </span>
+        <span class="toggle">
+          <input type="checkbox" role="switch" id="blockReelsRoutes" data-key="blockReelsRoutes" checked>
+          <span class="slider" aria-hidden="true"></span>
+        </span>
+      </label>
+
+      <label class="setting-item" for="hideSuggestedReels">
+        <span class="setting-text">
+          <span class="setting-title">Hide Suggested Reels in Feed</span>
+          <span class="setting-desc">Filter out Reels carousels &amp; posts</span>
+        </span>
+        <span class="toggle">
+          <input type="checkbox" role="switch" id="hideSuggestedReels" data-key="hideSuggestedReels" checked>
+          <span class="slider" aria-hidden="true"></span>
+        </span>
+      </label>
+
+      <label class="setting-item" for="hideOpenInApp">
+        <span class="setting-text">
+          <span class="setting-title">Hide &ldquo;Open in App&rdquo; Banners</span>
+          <span class="setting-desc">Suppress mobile web app prompts</span>
+        </span>
+        <span class="toggle">
+          <input type="checkbox" role="switch" id="hideOpenInApp" data-key="hideOpenInApp" checked>
+          <span class="slider" aria-hidden="true"></span>
+        </span>
+      </label>
+    </section>
+
+    <footer class="footer">
+      <span id="status" class="status" role="status" aria-live="polite"></span>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
